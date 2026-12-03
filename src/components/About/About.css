@@ -1,35 +1,8 @@
-.about {
-  position: relative;
-  padding: 80px 20px;
-  background: 
-    linear-gradient(rgba(3, 8, 20, 0.75), rgba(3, 8, 20, 0.85)),
-    url("/images/about-bg.jpg") center/cover no-repeat;
-  color: #eaeaea;
-}
-
-.about-content {
-  max-width: 1000px;
-  margin: auto;
-  text-align: center;
-}
-
-.about h2 {
-  font-size: 42px;
-  margin-bottom: 30px;
-  color: #4cc9f0;
-}
-
-.about img {
-  width: 100%;
-  max-width: 800px;
-  border-radius: 16px;
-  margin: 20px auto 30px;
-  display: block;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
-}
-
-.about p {
-  font-size: 17px;
-  line-height: 1.8;
-  color: #dcdcdc;
-}
+.about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.about-photo{position:relative}
+.about-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:var(--r);border:1px solid rgba(233,180,76,.4)}
+.about-photo img{position:relative;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.about-text h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,4.4vw,50px);line-height:1.1;margin-bottom:20px}
+.about-text p{color:#cfd4cb;font-size:18px;margin-bottom:16px}
+.about-text .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:40px}.about-photo::before{inset:12px -8px -12px 8px}}

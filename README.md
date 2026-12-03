@@ -1,19 +1,20 @@
-# 🌄 Una Tourism – Explore the Gateway to Dev Bhoomi
-Una Tourism is a modern, responsive tourism website built using **Astro + React JS** that showcases the cultural, spiritual, and natural beauty of **Una district, Himachal Pradesh**. The website provides travelers with essential information such as places to visit, accommodation options, cultural highlights, travel planning tips, and an interactive map – all in one elegant and user-friendly interface.
----
-## ✨ Features
-- ⚡ Built with **Astro + React JS** for high performance
-- 🎨 Elegant, modern, and responsive UI design
-- 🧭 Smooth navigation between sections
-- 🏞️ Tourist places with images, maps & official website links
-- 🏨 Stay & accommodation recommendations
-- 🎭 Culture, festivals, music & cuisine showcase
-- 🧳 Travel planning section (How to reach, best time to visit, local travel)
-- 🗺️ Interactive Google Maps integration
-- 📱 Mobile-friendly & SEO-optimized
----
-## 🛠 Tech Stack
-- **Astro** – Static site generation
-- **React JS** – Interactive components
-- **CSS** – Custom styling & animations
+# Una Tourism – Gateway to Dev Bhoomi
 
+A responsive tourism website for **Una, Himachal Pradesh**, built with **Astro + React**.
+
+## Sections
+Hero · About · Places · Culture (with detail popups) · Stay · Plan your trip · Map · Footer
+
+## Run locally
+```bash
+npm install
+npm run dev       # development
+npm run build     # production build in dist/
+npm run preview   # preview the build
+```
+
+## Editing content
+Each section is a component in `src/components/`. Places, stays, plans and culture items are plain lists at the top of their `.jsx` file, so you can edit text, images and links there. Images live in `public/images/`.
+
+## Deploy
+Static site: connect the GitHub repo to Vercel or Netlify (build command `npm run build`, output `dist`).

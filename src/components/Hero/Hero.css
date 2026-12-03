@@ -1,39 +1,18 @@
-.hero {
-  height: 100vh; 
-  background-image: url("/Himachal.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  position: relative;
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(2, 6, 23, 0.65); 
-}
-
-.hero-overlay {
-  position: relative;
-  z-index: 1;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  color: #f8fafc;
-}
-
-.hero h1 {
-  font-size: 52px;
-  font-weight: 600;
-  letter-spacing: 1px;
-}
-
-.hero p {
-  font-size: 20px;
-  margin-top: 12px;
-  color: #cbd5f5;
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(11,19,16,.55) 0%,rgba(11,19,16,.25) 40%,rgba(11,19,16,.92) 100%),url("/Himachal.jpg") center/cover no-repeat}
+.hero .eyebrow{color:#f4c862;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.hero h1,.hero p{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.hero-content{max-width:var(--max);width:100%;margin:0 auto;padding:140px var(--pad) 96px;animation:rise .9s ease both}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(42px,8vw,98px);line-height:1.02;letter-spacing:-.02em;max-width:900px}
+.hero p{margin-top:22px;max-width:520px;font-size:clamp(17px,2vw,21px);color:#e0ddd2}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.5);border-radius:14px}
+.scroll-cue span{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(14px)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(max-width:768px){
+  .hero{background:linear-gradient(180deg,rgba(11,19,16,.6) 0%,rgba(11,19,16,.5) 35%,rgba(11,19,16,.96) 100%),url("/Himachal.jpg") 40% center/cover no-repeat}
+  .hero-content{padding:120px var(--pad) 90px}
+  .hero-actions{gap:10px;flex-wrap:nowrap}
+  .hero-actions .btn{padding:13px 20px;font-size:16px;white-space:nowrap}
+  .scroll-cue{display:none}
 }
